@@ -1,0 +1,58 @@
+export const articles = [
+  {
+    id: 1,
+    title: "Jak jsem vybudoval byznys z nuly bez investorů",
+    excerpt: "Příběh o tom, jak lze v dnešní době postavit fungující firmu pouze s vlastními zdroji, zdravým rozumem a spoustou odvahy.",
+    category: "Byznys",
+    date: "2024-11-15",
+    readTime: "8 min",
+    slug: "byznys-z-nuly",
+  },
+  {
+    id: 2,
+    title: "Marketing v roce 2025: Co opravdu funguje",
+    excerpt: "AI mění pravidla hry. Podívejme se, které marketingové strategie přežijí revoluci a kde je největší příležitost.",
+    category: "Marketing",
+    date: "2024-10-28",
+    readTime: "6 min",
+    slug: "marketing-2025",
+  },
+  {
+    id: 3,
+    title: "Proč jsem přestal sledovat sociální sítě 30 dní",
+    excerpt: "Experiment, který změnil můj pohled na pozornost, produktivitu a to, co skutečně přináší hodnotu.",
+    category: "Osobní rozvoj",
+    date: "2024-10-10",
+    readTime: "5 min",
+    slug: "30-dni-bez-social",
+  },
+  {
+    id: 4,
+    title: "Investice do nemovitostí v roce 2024: Realita vs. mýty",
+    excerpt: "Trh nemovitostí se dramaticky změnil. Co jsem se naučil po deseti letech investování a co bych dělal jinak.",
+    category: "Investice",
+    date: "2024-09-22",
+    readTime: "10 min",
+    slug: "investice-nemovitosti-2024",
+  },
+  {
+    id: 5,
+    title: "Maugli.cz: Jak jsme škálovali e-shop na 8 cifrách",
+    excerpt: "Za kulisami jednoho z nejrychleji rostoucích e-shopů v ČR. Chyby, průlomy a lekcí, které bych neprodal.",
+    category: "Byznys",
+    date: "2024-09-05",
+    readTime: "12 min",
+    slug: "maugli-scaling",
+  },
+  {
+    id: 6,
+    title: "Filipíny: Proč mě tento ostrov změnil",
+    excerpt: "Cestování není o destinacích, ale o tom, co si z nich přivezete domů. Filipíny mi daly lekci, kterou jsem nečekal.",
+    category: "Cestování",
+    date: "2024-08-18",
+    readTime: "7 min",
+    slug: "filipiny-zmena",
+  },
+];
+
+export const categories = ["Vše", "Byznys", "Marketing", "Investice", "Osobní rozvoj", "Cestování"];
